@@ -29,7 +29,9 @@ User must log in the system.
 2.	Main scenario:
 User selects current day, select a person and an interval he wants to exchange. Another person can accept or deny invitation.
 3.	Alternative scenarios:
+
 E-1: Person denied invitation. Request is not confirmed.
+
 E-2: User can log out from system.
 4.	Postconditions: 
 Data is changed, other users can see updated data.
