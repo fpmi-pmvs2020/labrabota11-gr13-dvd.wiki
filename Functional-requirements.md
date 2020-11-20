@@ -27,8 +27,7 @@ User must log in the system.
 2.	Main scenario:
 User selects current day, select a person and an interval he wants to exchange. Another person can accept or deny invitation.
 3.	Alternative scenarios:
-E-1: There are no rooms in selected hotel. Then system provides opportunity to select another hotel.
-E-2: There are no routes to destination. Then system provides opportunity to choose another route.
-E-3: Reservation is not confirmed. Seeing that user can select another hotel or rooms or route.
+E-1: Person denied invitation. Request is not confirmed.
+E-2: User can log out from system.
 4.	Postconditions: 
 Data is changed, other users can see updated data.
