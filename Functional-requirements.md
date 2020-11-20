@@ -8,10 +8,8 @@ Application must be start.
 2.	Main scenario:
 User enters his login and password, system checks its validity (E-1). If login or password is incorrect, system provides opportunity to try again.
 3.	Alternative scenarios:
-
-E-1: Login or password is incorrect. User must repeat enter or log out of the application
-
-E-2: User can log out of the application.
+* E-1: Login or password is incorrect. User must repeat enter or log out of the application
+* E-2: User can log out of the application.
 4.	Postconditions:
 If login and password are correct, application provides access to the system.
 ### Scenario of checking data:
@@ -29,9 +27,7 @@ User must log in the system.
 2.	Main scenario:
 User selects current day, select a person and an interval he wants to exchange. Another person can accept or deny invitation.
 3.	Alternative scenarios:
-
-E-1: Person denied invitation. Request is not confirmed.
-
-E-2: User can log out from system.
+* E-1: Person denied invitation. Request is not confirmed.
+* E-2: User can log out from system.
 4.	Postconditions: 
 Data is changed, other users can see updated data.
