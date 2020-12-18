@@ -1,4 +1,4 @@
-Database scheme for the project:
+The database scheme for the project is as follows:
 
 ![](https://github.com/fpmi-pmvs2020/labrabota11-gr13-dvd/blob/basic/doc/Database%20Schema/DBSchema.png)
 
